@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS multi color website</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap');
+  </style>
+  <style>
+    :root {
+      --primary-color: #061111cc;
+      --text-color: white;
+      --secondary-color: #e3cff5cc;
+    }
+
+    body {
+      background-color: var(--secondary-color);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: 'poppins', sans-serif;
+    }
+
+    ul li {
+      display: inline;
+      list-style: none;
+      padding: 23px;
+      font-weight: bolder;
+      color: var(--text-color);
+    }
+
+    nav {
+      background-color: var(--primary-color);
+      padding: 12px 0;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    ul li a {
+      text-decoration: none;
+      color: var(--text-color);
+
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f3f3;
+    }
+
+    table {
+      background: linear-gradient(to right, lightblue, rgb(221, 131, 131));
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      margin: 40px auto;
+    }
+
+    td {
+      padding: 10px;
+    }
+
+    input {
+      padding: 9px;
+      width: 300px;
+      border: 3px solid darkred;
+      border-radius: 5px;
+    }
+
+    input[type="submit"] {
+      background: #4CAF50;
+      color: wHITE;
+      border: none;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background: #45a049;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/">About</a></li>
+        <li><a href="/">Services</a></li>
+        <li><a href="/">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <br>
+  <div class="welc">
+    <H2> STEP 1 </H2>
+  </div>
+  <form>
+    <table>
+      <tr>
+        <th colspan="2">Login Form</th>
+      </tr>
+      <tr>
+        <td>Username:</td>
+        <td><input type="text" name="username" required></td>
+      </tr>
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" name="password" required></td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <input type="submit" value="Login">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
